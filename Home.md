@@ -59,6 +59,8 @@ Review Creator 	| yes							| yes
 Role "Author"	| yes (if status not Draft)		| no							
 Role "Editor"	| yes 							| yes (if status not Draft)		
 
+
+
 ** Learning Outcomes**
 
 Learning Outcomes (LO) haben keinen Status bzw. immer den gleichen (published).
@@ -69,4 +71,29 @@ User 			| Can View						| Can Edit
 LO Creator 		| yes							| yes							
 Role "Author"	| yes 							| yes							
 Role "Editor"	| yes 							| yes 
+
+
+
+Tabellen
+----
+
+Item				Review				LearnOut
+* item_title		* review_title		* learnout_title
+* date				* date
+* item_type			* item_type
+* item_author		* item_author
+					* review_author
+* level_FW								* level_FW
+* level_PW								* level_PW
+* level_KW								* level_KW
+* item_points
+					* score
+					* level
+					* overall
+* no_of_reviews
+* learnout
+* difficulty
+										* items
+
+
 
