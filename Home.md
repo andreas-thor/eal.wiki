@@ -2,6 +2,7 @@
 E-Assessment Literacy
 ===
 
+[Item](Item.md)
 
 
 Rollen- und Domänenkonzept
@@ -34,17 +35,6 @@ Es gibt für jede Domäne zwei Rollen:
 
 **Items**
 
-Items haben einen Status
-- Draft: Während des Entwurfs eines Items; Item ist sichtbar für den Item Creator
-- Pending: Item ist in der Begutachtungsphase; sichtbar für alle
-- Published: Item ist durch Editor publiziert worden; sichtbar für alle
-
-
-User 			| Can View						| Can Edit						| Set Status To
------			| -----							| -----							| ------
-Item Creator 	| yes							| yes							| Draft or Pending
-Role "Author"	| yes (if status not Draft)		| no							| -
-Role "Editor"	| yes 							| yes (if status not Draft)		| Pending or Publish
 
 
 **Reviews**
@@ -94,6 +84,8 @@ Item				Review				LearnOut
 * learnout
 * difficulty
 										* items
+
+
 
 
 
