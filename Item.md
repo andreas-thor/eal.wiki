@@ -18,15 +18,19 @@ Attribute
 
 
 Aktionen
-- View Item (Bulk)
+- View Item 
 - Edit Item
-- Trash Item (Bulk)
-- Add Item To Basket (Bulk)
+- Trash Item 
 - Show All Reviews
 - Add New Review
 - View Learning Outcome
 - Edit Learning Outcome
- 
+
+
+Bulk Aktionen
+- View Items
+- Trash Items
+- Add Items To Basket 
 
 **Status**
 
