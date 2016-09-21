@@ -2,6 +2,8 @@
 E-Assessment Literacy
 ===
 
+[jghjdf](eal/tree/master/EAssLit_wide.png)
+
 [Präsentation](https://github.com/andreas-thor/eal/blob/master/EAssLit_wide.png)
 
 [Item](Item)
