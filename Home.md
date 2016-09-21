@@ -2,6 +2,8 @@
 E-Assessment Literacy
 ===
 
+[Präsentation](EAssLit.pdf)
+
 [Item](Item)
 
 
