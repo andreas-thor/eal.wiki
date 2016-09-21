@@ -10,7 +10,10 @@ E-Assessment Literacy
 <a href="blob/master/EAssLiT.pdf">fkdfjkldkfj3</a>
 
 
+
+
 [Präsentation](https://github.com/andreas-thor/eal/blob/master/EAssLit_wide.png)
+[Präsentation](https://github.com/andreas-thor/eal.wiki/blob/master/EAssLiT.pdf)
 
 [Item](Item)
 
