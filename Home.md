@@ -7,6 +7,9 @@ E-Assessment Literacy
 <a href="../blob/master/README.md">fkdfjkldkfj1</a>
 <a href="../blob/master/EAssLit_wide.png">fkdfjkldkfj2</a>
 
+<a href="blob/master/EAssLiT.pdf">fkdfjkldkfj3</a>
+
+
 [Präsentation](https://github.com/andreas-thor/eal/blob/master/EAssLit_wide.png)
 
 [Item](Item)
