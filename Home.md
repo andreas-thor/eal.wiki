@@ -2,33 +2,33 @@
 E-Assessment Literacy
 ===
 
-[Pr�sentation](EAssLit.pdf)
+[Präsentation](https://github.com/andreas-thor/eal/blob/master/EAssLit_wide.png)
 
 [Item](Item)
 
 
-Rollen- und Domänenkonzept
+Rollen- und DomÃ¤nenkonzept
 ----
 
-** Domäne**
+** DomÃ¤ne**
 
-Eine Domäne repräsentiert eine Arbeitsgruppe. Sie besteht aus
+Eine DomÃ¤ne reprÃ¤sentiert eine Arbeitsgruppe. Sie besteht aus
 
 * einer Taxonomy
 * zugeordneten Nutzern
 
-Nutzer können unterschiedlichen Domänen zugeordnet sein (und dort auch unterschiedliche Rollen einnehmen).
-Während der Arbeit wird immer eine *aktuelle Domäne* verwendet.
-Die dabei erstellten Items und Learning Outcomes "gehören" dann zur Domäne.
-Nutzer arbeiten grundsätzlich nur mit Items / Reviews / Learning Outcomes der aktuellen Domäne.
-Die aktuelle Domäne kann der Nutzer jederzeit umstellen (aus der Liste der ihm zugeordneten Domänen).
+Nutzer kÃ¶nnen unterschiedlichen DomÃ¤nen zugeordnet sein (und dort auch unterschiedliche Rollen einnehmen).
+WÃ¤hrend der Arbeit wird immer eine *aktuelle DomÃ¤ne* verwendet.
+Die dabei erstellten Items und Learning Outcomes "gehÃ¶ren" dann zur DomÃ¤ne.
+Nutzer arbeiten grundsÃ¤tzlich nur mit Items / Reviews / Learning Outcomes der aktuellen DomÃ¤ne.
+Die aktuelle DomÃ¤ne kann der Nutzer jederzeit umstellen (aus der Liste der ihm zugeordneten DomÃ¤nen).
 
 
 
 **Rollen**
 
-Es gibt für jede Domäne zwei Rollen: 
-- Author: "normaler" Nutzer, der Items erstellen, eigene Items überarbeiten und andere Items begutachten kann
+Es gibt fÃ¼r jede DomÃ¤ne zwei Rollen: 
+- Author: "normaler" Nutzer, der Items erstellen, eigene Items Ã¼berarbeiten und andere Items begutachten kann
 - Editor: "privilegierter" Nutzer, der alle Items bearbeiten und "publizieren" kann
 
 
@@ -42,7 +42,7 @@ Es gibt für jede Domäne zwei Rollen:
 **Reviews**
 
 Reviews haben einen Status
-- Draft: Während des Entwurfs des Reviews; nur sichtbar für den 
+- Draft: WÃ¤hrend des Entwurfs des Reviews; nur sichtbar fÃ¼r den 
 - Published: Review ist fertig gestellt
 
 User 			| Can View						| Can Edit						
