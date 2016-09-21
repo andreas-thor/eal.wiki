@@ -5,7 +5,8 @@ E-Assessment Literacy
 [jghjdf](eal/tree/master/EAssLit_wide.png)
 
 <a href="../blob/master/README.md">fkdfjkldkfj1</a>
-<a href="../blob/master/EAssLit_wide.png">fkdfjkldkfj2</a>
+
+<a href="../blob/master/doc/EAssLiT.pdf">fkdfjkldkfj2</a>
 
 <a href="blob/master/EAssLiT.pdf">fkdfjkldkfj3</a>
 
