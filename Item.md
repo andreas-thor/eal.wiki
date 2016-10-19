@@ -1,6 +1,20 @@
 #Item
 
 
+Ein Item hat einen Titel, einer Fall-/Problemvignette sowie eine Aufgabenstellung.
+Je nach Type des Items (Single Choice, Multiple Choice) gibt es mehrere Antwortoptionen mit zugehörigen Punktzahlen.
+Ein Item kann einem Learning Outcome zugeordnet sein.
+Analog zum Learning Outcome sind einem Item ein Anforderungsstufe sowie ein oder mehrere Terme aus der Domänen-Taxonomie zugeordnet sein.
+Die Item-Zuordnungen können dabei jeweils von den Learning-Outcome-Zuordnungen abweichen.  
+Nachfolgende Abbildung zeigt ein Beispiel.
+
+[[https://github.com/andreas-thor/eal/blob/master/doc/Example_Item.png|alt=Example for Item]]
+
+Jedes Item hat einen von drei möglichen Stati (der sich im Verlauf des Prozesses der Item-Erstellung ändert): 
+- Draft: Während des Entwurfs eines Items; noch nicht für den Begutachtungsprozess vorgesehen
+- Pending: Item ist in der Begutachtungsphase
+- Published: Item ist durch Editor publiziert worden
+
 
 ##Tabellendarstellung
 
@@ -38,10 +52,7 @@
 
 ##Status
 
-Items haben einen Status
-- Draft: Während des Entwurfs eines Items; noch nicht für den Begutachtungsprozess vorgesehen
-- Pending: Item ist in der Begutachtungsphase
-- Published: Item ist durch Editor publiziert worden
+
 
 
 ##Rechte

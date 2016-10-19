@@ -7,9 +7,8 @@ Nachfolgende Abbildung zeigt ein Beispiel.
 
 [[https://github.com/andreas-thor/eal/blob/master/doc/Example_LO.png|alt=Example for Learning Outcome]]
 
-
-
-
+Je nach gewählter Anforderungsstufe erscheinen "Super-Verben" als Unterstützung unter der Beschreibung.
+Ein Klick auf einen Super-Verb-Button fügt das Verb in die Beschreibung an der aktuellen Cursor-Position ein.
 
 
 ##Tabellendarstellung
