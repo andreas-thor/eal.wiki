@@ -6,16 +6,17 @@ E-Assessment Literacy
 <a href="../blob/master/doc/EAssLiT.pdf">Pr�sentation</a>
 
 
-
-[Item](Item)
-
+Content Typen
+---
+* [Item](Item)
+* [Learning Outcome](LO)
 
 Rollen- und DomÃ¤nenkonzept
 ----
 
-** DomÃ¤ne**
+** Dom�ne**
 
-Eine DomÃ¤ne reprÃ¤sentiert eine Arbeitsgruppe. Sie besteht aus
+Eine Dom�ne reprÃ¤sentiert eine Arbeitsgruppe. Sie besteht aus
 
 * einer Taxonomy
 * zugeordneten Nutzern
@@ -55,17 +56,6 @@ Role "Author"	| yes (if status not Draft)		| no
 Role "Editor"	| yes 							| yes (if status not Draft)		
 
 
-
-** Learning Outcomes**
-
-Learning Outcomes (LO) haben keinen Status bzw. immer den gleichen (published).
-
-
-User 			| Can View						| Can Edit						
------			| -----							| -----							
-LO Creator 		| yes							| yes							
-Role "Author"	| yes 							| yes							
-Role "Editor"	| yes 							| yes 
 
 
 
