@@ -57,6 +57,6 @@ Auf Basis eines Item Status sowie der Nutzerrolle gelten folgende Rechte:
 
 User 			| Can View						| Can Edit						| Set Status To
 -----			| -----							| -----							| ------
-Item Creator 	| yes							| yes (if status not published)	| Draft or Pending
+Item-Autor 		| yes							| yes (if status not published)	| Draft or Pending
 Role "Author"	| yes (if status not Draft)		| no							| -
 Role "Editor"	| yes 							| yes 							| Draft, Pending or Published

@@ -10,7 +10,7 @@ Zusätzlich enthält das Review eine Zuordnung des Items zur Anforderungsstufe.
 Die beim Item getroffene Zuordnung ist als Hilfestellung grau hinterlegt.     
 
 Reviews haben keinen Status. Jeder Nutzer kann alle Reviews sehen.
-Das Ändern sowie Löschen von Reviews steht nur dem Review-Erstellung sowie Nutzer der Rolle Editor zur Verfügung.
+Das Ändern sowie Löschen von Reviews steht nur dem Review-Ator sowie Nutzern der Rolle Editor zur Verfügung.
 
 Nachfolgende Abbildung zeigt ein Beispiel für ein Review des [Beispiel-Items](Item).
 Für einzelne Aspekte mahnt das Review eine Korrektur an.
@@ -23,31 +23,28 @@ Das Feedback begründet die Entscheidung.
 
 ##Tabellendarstellung
 
-Die tabellarische Darstellung aller Learning Outcomes ist erreichbar unter Menu > Metadata > Learn. Oucomes.
+Die tabellarische Darstellung aller Reviews ist erreichbar unter Items > Reviews.
+Die Reviews eines Items sind in der Item-Tabelle unter der Aktion Show All Reviews erreichbar.
   
 ###Attribute
-- Title		
-- Date: Datum der letzten Änderung				
-- Author		
-- FW: Level Faktenwissen (Erinnern, Verstehen, Anwenden, Analysieren, Evaluieren, Erschaffen) 			
-- KW: Level Konzeptwissen
-- PW: Level Prozesswissen			
-- Items: Anzahl der Items mit diesem Learning Outcome
-
+- Title: Titel des zugehörigen Items		
+- Date: Datum der letzten Änderung
+- Type: Typ des Items				
+- Author Review
+- Author Item
+- Score: Aggregation der Bewertungsmatrix
+- Level: Anzeigen einer Abweichung der Anforderungsstufe zwischen Item und Review
+- Overall: Revisionsurteil
 
 ###Aktionen
-- View Learning Outcome 
-- Edit Learning Outcome
-- Trash Learning Outcome 
-- Show All Items
-- Add New Single Choice Item
-- Add New Multiple Choice Item
+- View Review 
+- Edit Review
+- Trash Review 
 
 
 ###Bulk Aktionen
-- View Learning Outcomes
-- Trash Learning Outcomes
-- Add Items To Basket: Fügt den Learning Outcomes zugeordnete Items dem Basket hinzu  
+- View Reviews
+- Trash Reviews
 
 
 
