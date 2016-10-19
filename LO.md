@@ -5,7 +5,9 @@ Einem Learning Outcome ist einer Anforderungs
 
 <img src="../blob/master/doc/Example_LO.png" />
 
+[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 
+[[https://github.com/andreas-thor/eal/blob/master/doc/Example_LO.png|alt=Example for Learning Outcome]]
 
 Learning Outcomes haben keinen Status. Jeder Nutzer kann alle Learning Outcomes sehen, ändern und löschen.
 
