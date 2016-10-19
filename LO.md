@@ -1,21 +1,21 @@
 #Learning Outcomes
 
-Ein Learning Outcome hat einen Titel und eine Beschreibung.
-Einem Learning Outcome ist einer Anforderungs
-
-<img src="../blob/master/doc/Example_LO.png" />
-
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+Ein Learning Outcome hat einen Titel sowie eine Beschreibung und ist einer Anforderungsstufe zugeordnet.
+Einem Learning Outcome können ein oder mehrere Terme aus der Domänen-Taxonomie zugeordnet sein.
+Learning Outcomes haben keinen Status. Jeder Nutzer kann alle Learning Outcomes sehen, ändern und löschen.
+Nachfolgende Abbildung zeigt ein Beispiel.
 
 [[https://github.com/andreas-thor/eal/blob/master/doc/Example_LO.png|alt=Example for Learning Outcome]]
 
-Learning Outcomes haben keinen Status. Jeder Nutzer kann alle Learning Outcomes sehen, ändern und löschen.
+
 
 
 
 
 ##Tabellendarstellung
 
+Die tabellarische Darstellung aller Learning Outcomes ist erreichbar unter Menu > Metadata > Learn. Oucomes.
+  
 ###Attribute
 - Title		
 - Date: Datum der letzten Änderung				
