@@ -6,7 +6,9 @@ Je nach Type des Items (Single Choice, Multiple Choice) gibt es mehrere Antworto
 Ein Item kann einem Learning Outcome zugeordnet sein.
 Analog zum Learning Outcome sind einem Item ein Anforderungsstufe sowie ein oder mehrere Terme aus der Domänen-Taxonomie zugeordnet sein.
 Die Item-Zuordnungen können dabei jeweils von den Learning-Outcome-Zuordnungen abweichen.  
-Nachfolgende Abbildung zeigt ein Beispiel.
+
+
+Nachfolgende Abbildung zeigt ein Beispiel eines Items, welches sich auf das [beispielhafte Learning Outcome](LO) bezieht.
 
 [[https://github.com/andreas-thor/eal/blob/master/doc/Example_Item.png|alt=Example for Item]]
 
@@ -47,12 +49,6 @@ Jedes Item hat einen von drei möglichen Stati (der sich im Verlauf des Prozesses
 - View Items
 - Trash Items
 - Add Items To Basket 
-
-
-
-##Status
-
-
 
 
 ##Rechte
