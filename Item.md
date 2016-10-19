@@ -1,8 +1,8 @@
 #Item
 
 
-##Tabellendarstellung
 
+##Tabellendarstellung
 
 ###Attribute
 - Title		
@@ -13,7 +13,7 @@
 - Points: Maximalpunktzahl			
 - FW: Level Faktenwissen (Erinnern, Verstehen, Anwenden, Analysieren, Evaluieren, Erschaffen) 			
 - KW: Level Konzeptwissen
-- PW: Level Prozesswissem
+- PW: Level Prozesswissen
 - Reviews: Anzahl der Reviews
 - Learn. Out.: zugeordnetes Learning Outcome
 - Difficulty: Schwierigkeitsgrad (auf Basis importierter Testergebnisse; zwischen 0 und 1 in 0.1-Schritten)
@@ -34,17 +34,19 @@
 - Trash Items
 - Add Items To Basket 
 
-**Status**
+
+
+##Status
 
 Items haben einen Status
-- Draft: Während des Entwurfs eines Items; Item ist sichtbar für den Item Creator
-- Pending: Item ist in der Begutachtungsphase; sichtbar für alle
-- Published: Item ist durch Editor publiziert worden; sichtbar für alle
+- Draft: Während des Entwurfs eines Items; noch nicht für den Begutachtungsprozess vorgesehen
+- Pending: Item ist in der Begutachtungsphase
+- Published: Item ist durch Editor publiziert worden
 
 
-**Rechte**
+##Rechte
 
-Auf Basis eines Item Status sowie de Nutzerrolle gelten folgende Rechte:
+Auf Basis eines Item Status sowie der Nutzerrolle gelten folgende Rechte:
 
 User 			| Can View						| Can Edit						| Set Status To
 -----			| -----							| -----							| ------
