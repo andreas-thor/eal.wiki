@@ -1,23 +1,25 @@
-Item
-===
-
-**Tabellendarstellung**
-
-Attribute
-- item_title		
-- date				
-- item_type			
-- item_author		
-- level_FW			
-- level_PW			
-- level_KW			
-- item_points
-- no_of_reviews
-- learnout
-- difficulty
+#Item
 
 
-Aktionen
+##Tabellendarstellung
+
+
+###Attribute
+- Title		
+- Date: Datum der letzten Änderung)				
+- Type: Single Choice oder Multiple Choice)
+- Taxonomy: Termannotationen aus Domänentaxonomie  			
+- Author
+- Points: Maximalpunktzahl			
+- FW: Level Faktenwissen (Erinnern, Verstehen, Anwenden, Analysieren, Evaluieren, Erschaffen) 			
+- KW: Level Konzeptwissen
+- PW: Level Prozesswissem
+- Reviews: Anzahl der Reviews
+- Learn. Out.: zugeordnetes Learning Outcome
+- Difficulty: Schwierigkeitsgrad (auf Basis importierter Testergebnisse; zwischen 0 und 1 in 0.1-Schritten)
+
+
+###Aktionen
 - View Item 
 - Edit Item
 - Trash Item 
@@ -27,7 +29,7 @@ Aktionen
 - Edit Learning Outcome
 
 
-Bulk Aktionen
+###Bulk Aktionen
 - View Items
 - Trash Items
 - Add Items To Basket 
