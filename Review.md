@@ -17,7 +17,7 @@ Für einzelne Aspekte mahnt das Review eine Korrektur an.
 Zusätzlich weicht es von der Einordnung in die Anforderungsstufe ab.
 Das Feedback begründet die Entscheidung.
 
-[[https://github.com/andreas-thor/eal/blob/master/doc/Example_LO.png|alt=Example for Learning Outcome]]
+[[https://github.com/andreas-thor/eal/blob/master/doc/Example_Review.png|alt=Example for Learning Outcome]]
 
 
 
