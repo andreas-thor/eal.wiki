@@ -20,8 +20,11 @@ Jedes Item hat einen von drei möglichen Stati (der sich im Verlauf des Prozesses
 
 ##Tabellendarstellung
 
+Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl der Items pro Seite auswählen.
+
 ###Attribute
-- Title		
+- Title	
+- Id: Eindeutige Id	
 - Date: Datum der letzten Änderung)				
 - Type: Single Choice oder Multiple Choice)
 - Taxonomy: Termannotationen aus Domänentaxonomie  			
@@ -33,13 +36,16 @@ Jedes Item hat einen von drei möglichen Stati (der sich im Verlauf des Prozesses
 - Reviews: Anzahl der Reviews
 - Learn. Out.: zugeordnetes Learning Outcome
 - Difficulty: Schwierigkeitsgrad (auf Basis importierter Testergebnisse; zwischen 0 und 1 in 0.1-Schritten)
+- Note: Notiz
+- Flag
+
 
 
 ###Aktionen
 - View Item 
 - Edit Item
 - Trash Item 
-- Show All Reviews
+- List All Reviews: Tabellendarstellung aller Reviews zum Item
 - Add New Review
 - View Learning Outcome
 - Edit Learning Outcome
@@ -49,7 +55,11 @@ Jedes Item hat einen von drei möglichen Stati (der sich im Verlauf des Prozesses
 - View Items
 - Trash Items
 - Add Items To Basket 
-
+- Mark Items: Flag wird gesetzt
+- Unmark Items: Flag wird entfernt
+- Publish Items: Status wird auf Publised gesetzt
+- Set Items To Pending Review: Status wird auf Pending gesetzt
+- Revert To Draft: Status wird auf Draft gesetzt
 
 ##Rechte
 
