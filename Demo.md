@@ -1,17 +1,17 @@
-Notizen fÃ¼r eine Live-Demo
+Notizen für eine Live-Demo
 demo.easlit.de
 
 
-DomÃ¤ne: Potpourri
+Domäne: Potpourri
 * 1 Taxonomy
 * 3 Nutzer
   * alice, bob: Autoren
   * charlie: Editor
 
-Dashboard erklÃ¤ren, *WAS* es gibt (Items, Reviews, Taxonomy, Learning Outcomes)
+Dashboard erklären, *WAS* es gibt (Items, Reviews, Taxonomy, Learning Outcomes)
 
 1. Taxonomy (Metadata > "Name der Taxonomy" (Potpourri))
-2. Learning Outcomes (Text mit Superverben gemÃ¤ÃŸ Anforderungsstufe, Einordnung in Taxonomy)
+2. Learning Outcomes (Text mit Superverben gemäß Anforderungsstufe, Einordnung in Taxonomy)
 3. Items zeigen
 4. Alle 4 Reviews (je 2 zu 2 Items)
 
@@ -19,10 +19,10 @@ Prozess:
 
 1) Autor erstellt Item und setzt Status auf Pending Review
 2) Andere (Autoren oder Editoren) erstellen Reviews
-3) Ein Editor kann Status auf "Published" oder zurÃ¼ck zu "Draft"
+3) Ein Editor kann Status auf "Published" oder zurück zu "Draft"
 
 Item Basket
-- befÃ¼llen
+- befüllen
 - Table
 - Explorer (Topic nur vertikal!)
 - Viewer mit Download
