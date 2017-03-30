@@ -1,4 +1,4 @@
-#Item
+# Item
 
 
 Ein Item hat einen Titel, einer Fall-/Problemvignette sowie eine Aufgabenstellung.
@@ -18,11 +18,11 @@ Jedes Item hat einen von drei möglichen Stati (der sich im Verlauf des Prozesses
 - Published: Item ist durch Editor publiziert worden
 
 
-##Tabellendarstellung
+## Tabellendarstellung
 
 Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl der Items pro Seite auswählen.
 
-###Attribute
+### Attribute
 - Title	
 - Id: Eindeutige Id	
 - Date: Datum der letzten Änderung)				
@@ -41,7 +41,7 @@ Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl 
 
 
 
-###Aktionen
+### Aktionen
 - View Item 
 - Edit Item
 - Trash Item 
@@ -51,7 +51,7 @@ Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl 
 - Edit Learning Outcome
 
 
-###Bulk Aktionen
+### Bulk Aktionen
 - View Items
 - Trash Items
 - Add Items To Basket 
@@ -61,7 +61,7 @@ Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl 
 - Set Items To Pending Review: Status wird auf Pending gesetzt
 - Revert To Draft: Status wird auf Draft gesetzt
 
-##Rechte
+## Rechte
 
 Auf Basis eines Item Status sowie der Nutzerrolle gelten folgende Rechte:
 
