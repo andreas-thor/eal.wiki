@@ -1,4 +1,4 @@
-#Review
+# Review
 
 Ein Review bezieht sich auf genau ein Item und definiert ein Revisionsurteil (akzeptiert, überarbeiten oder abgelehnt).
 Es beinhaltet eine Bewertungsmatrix, welche jedes Elemente des Items
@@ -21,12 +21,12 @@ Das Feedback begründet die Entscheidung.
 
 
 
-##Tabellendarstellung
+## Tabellendarstellung
 
 Die tabellarische Darstellung aller Reviews ist erreichbar unter Items > Reviews.
 Die Reviews eines Items sind in der Item-Tabelle unter der Aktion Show All Reviews erreichbar.
   
-###Attribute
+### Attribute
 - Title: Titel des zugehörigen Items		
 - Date: Datum der letzten Änderung
 - Type: Typ des Items				
@@ -36,13 +36,13 @@ Die Reviews eines Items sind in der Item-Tabelle unter der Aktion Show All Revie
 - Level: Anzeigen einer Abweichung der Anforderungsstufe zwischen Item und Review
 - Overall: Revisionsurteil
 
-###Aktionen
+### Aktionen
 - View Review 
 - Edit Review
 - Trash Review 
 
 
-###Bulk Aktionen
+### Bulk Aktionen
 - View Reviews
 - Trash Reviews
 

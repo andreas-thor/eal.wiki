@@ -1,4 +1,4 @@
-#Learning Outcomes
+# Learning Outcomes
 
 Ein Learning Outcome hat einen Titel sowie eine Beschreibung und ist einer Anforderungsstufe zugeordnet.
 Einem Learning Outcome können ein oder mehrere Terme aus der Domänen-Taxonomie zugeordnet sein.
@@ -11,11 +11,11 @@ Je nach gewählter Anforderungsstufe erscheinen "Super-Verben" als Unterstützung 
 Ein Klick auf einen Super-Verb-Button fügt das Verb in die Beschreibung an der aktuellen Cursor-Position ein.
 
 
-##Tabellendarstellung
+## Tabellendarstellung
 
 Die tabellarische Darstellung aller Learning Outcomes ist erreichbar unter Menu > Metadata > Learn. Oucomes.
   
-###Attribute
+### Attribute
 - Title		
 - Date: Datum der letzten Änderung				
 - Author		
@@ -25,7 +25,7 @@ Die tabellarische Darstellung aller Learning Outcomes ist erreichbar unter Menu 
 - Items: Anzahl der Items mit diesem Learning Outcome
 
 
-###Aktionen
+### Aktionen
 - View Learning Outcome 
 - Edit Learning Outcome
 - Trash Learning Outcome 
@@ -34,7 +34,7 @@ Die tabellarische Darstellung aller Learning Outcomes ist erreichbar unter Menu 
 - Add New Multiple Choice Item
 
 
-###Bulk Aktionen
+### Bulk Aktionen
 - View Learning Outcomes
 - Trash Learning Outcomes
 - Add Items To Basket: Fügt den Learning Outcomes zugeordnete Items dem Basket hinzu  

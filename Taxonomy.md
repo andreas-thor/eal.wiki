@@ -1,4 +1,4 @@
-#Taxonomy
+# Taxonomy
 
 
 Eine Taxanomie ist eine Hierarchie von Fachbegriffen (hierarchische angeordnete Schlagworte) zu einem Thema.
