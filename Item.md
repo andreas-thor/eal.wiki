@@ -46,6 +46,7 @@ Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl 
 - Edit Item
 - Trash Item 
 - List All Reviews: Tabellendarstellung aller Reviews zum Item
+- View All Reviews: Ansicht aller Reviews inkl. Item
 - Add New Review
 - View Learning Outcome
 - Edit Learning Outcome
@@ -53,6 +54,7 @@ Mittels "Screen Options" lassen sich die angezeigten Attribute sowie die Anzahl 
 
 ### Bulk Aktionen
 - View Items
+- View Items incl. Reviews
 - Trash Items
 - Add Items To Basket 
 - Mark Items: Flag wird gesetzt

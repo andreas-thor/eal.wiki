@@ -29,7 +29,8 @@ Die tabellarische Darstellung aller Learning Outcomes ist erreichbar unter Menu 
 - View Learning Outcome 
 - Edit Learning Outcome
 - Trash Learning Outcome 
-- Show All Items
+- List All Items: Alle Items, denen das Learning Outcome zugeordnet ist, werden in Tabellendarstellung dargestellt
+- View All Items: Alle Items, denen das Learning Outcome zugeordnet ist, werden in der Vorschau angezeigt 
 - Add New Single Choice Item
 - Add New Multiple Choice Item
 
